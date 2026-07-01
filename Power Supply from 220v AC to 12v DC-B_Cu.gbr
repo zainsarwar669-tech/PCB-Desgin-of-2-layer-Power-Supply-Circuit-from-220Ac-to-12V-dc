@@ -1,0 +1,222 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.4*%
+%TF.CreationDate,2026-07-01T16:15:39+05:00*%
+%TF.ProjectId,Power Supply from 220v AC to 12v DC,506f7765-7220-4537-9570-706c79206672,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Copper,L2,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.4) date 2026-07-01 16:15:39*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+G04 Aperture macros list end*
+%TA.AperFunction,ComponentPad*%
+%ADD10R,1.905000X2.000000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD11O,1.905000X2.000000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD12C,1.600000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD13C,1.440000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD14RoundRect,0.250000X1.050000X-1.050000X1.050000X1.050000X-1.050000X1.050000X-1.050000X-1.050000X0*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD15C,2.600000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD16RoundRect,0.250000X-1.050000X1.050000X-1.050000X-1.050000X1.050000X-1.050000X1.050000X1.050000X0*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD17RoundRect,0.249999X-0.850001X0.850001X-0.850001X-0.850001X0.850001X-0.850001X0.850001X0.850001X0*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD18C,2.200000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD19R,1.800000X1.800000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD20C,1.800000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD21RoundRect,0.249999X-0.850001X-0.850001X0.850001X-0.850001X0.850001X0.850001X-0.850001X0.850001X0*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD22C,2.000000*%
+%TD*%
+%TA.AperFunction,ViaPad*%
+%ADD23C,0.600000*%
+%TD*%
+%TA.AperFunction,Conductor*%
+%ADD24C,1.000000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.P,LM347,1,ADJ_1*%
+%TO.N,Net-(U1-ADJ)*%
+X133731000Y-63180000D03*
+D11*
+%TO.P,LM347,2,VO_2*%
+%TO.N,Net-(D6-K)*%
+X136271000Y-63180000D03*
+%TO.P,LM347,3,VI_3*%
+%TO.N,Net-(D2-K)*%
+X138811000Y-63180000D03*
+%TD*%
+D12*
+%TO.P,180 ohm,1*%
+%TO.N,Net-(D6-K)*%
+X120269000Y-83058000D03*
+%TO.P,180 ohm,2*%
+%TO.N,Net-(U1-ADJ)*%
+X127889000Y-83058000D03*
+%TD*%
+D13*
+%TO.P,Potentiometer,1,1_1*%
+%TO.N,Net-(U1-ADJ)*%
+X107315000Y-62230000D03*
+%TO.P,Potentiometer,2,2_2*%
+%TO.N,GND*%
+X104775000Y-62230000D03*
+%TO.P,Potentiometer,3,3_3*%
+X102235000Y-62230000D03*
+%TD*%
+D12*
+%TO.P,1k,1*%
+%TO.N,Net-(D2-K)*%
+X105029000Y-76962000D03*
+%TO.P,1k,2*%
+%TO.N,Net-(D5-A)*%
+X105029000Y-84582000D03*
+%TD*%
+D14*
+%TO.P,12V OUTPUT,1,Pin_1_1*%
+%TO.N,Net-(D6-A)*%
+X147447000Y-75184000D03*
+D15*
+%TO.P,12V OUTPUT,2,Pin_2_2*%
+%TO.N,GND*%
+X147447000Y-70104000D03*
+%TD*%
+D16*
+%TO.P,Transformer Input,1,Pin_1_1*%
+%TO.N,Net-(D1-K)*%
+X76073000Y-70104000D03*
+D15*
+%TO.P,Transformer Input,2,Pin_2_2*%
+%TO.N,Net-(D3-K)*%
+X76073000Y-75184000D03*
+%TD*%
+D17*
+%TO.P,ZENER DIODE,1,K_1*%
+%TO.N,Net-(D6-K)*%
+X134493000Y-68834000D03*
+D18*
+%TO.P,ZENER DIODE,2,A_2*%
+%TO.N,Net-(D6-A)*%
+X134493000Y-78994000D03*
+%TD*%
+D19*
+%TO.P,LED,1,K_1*%
+%TO.N,GND*%
+X103251000Y-70866000D03*
+D20*
+%TO.P,LED,2,A_2*%
+%TO.N,Net-(D5-A)*%
+X105791000Y-70866000D03*
+%TD*%
+D21*
+%TO.P,1N4001,1,K_1*%
+%TO.N,Net-(D2-K)*%
+X87757000Y-81788000D03*
+D18*
+%TO.P,1N4001,2,A_2*%
+%TO.N,Net-(D3-K)*%
+X97917000Y-81788000D03*
+%TD*%
+D21*
+%TO.P,1N4001,1,K_1*%
+%TO.N,Net-(D3-K)*%
+X87503000Y-75184000D03*
+D18*
+%TO.P,1N4001,2,A_2*%
+%TO.N,GND*%
+X97663000Y-75184000D03*
+%TD*%
+D21*
+%TO.P,1N4001,1,K_1*%
+%TO.N,Net-(D2-K)*%
+X87249000Y-68834000D03*
+D18*
+%TO.P,1N4001,2,A_2*%
+%TO.N,Net-(D1-K)*%
+X97409000Y-68834000D03*
+%TD*%
+D21*
+%TO.P,1N4001,1,K_1*%
+%TO.N,Net-(D1-K)*%
+X86995000Y-62484000D03*
+D18*
+%TO.P,1N4001,2,A_2*%
+%TO.N,GND*%
+X97155000Y-62484000D03*
+%TD*%
+D12*
+%TO.P,100nF,1*%
+%TO.N,Net-(D2-K)*%
+X113411000Y-83312000D03*
+%TO.P,100nF,2*%
+%TO.N,GND*%
+X115911000Y-83312000D03*
+%TD*%
+D22*
+%TO.P,2200uF,1*%
+%TO.N,Net-(D2-K)*%
+X115951000Y-68580000D03*
+%TO.P,2200uF,2*%
+%TO.N,GND*%
+X123451000Y-68580000D03*
+%TD*%
+D23*
+%TO.N,Net-(U1-ADJ)*%
+X131826000Y-76454000D03*
+%TO.N,Net-(D5-A)*%
+X108458000Y-78740000D03*
+%TD*%
+%TO.N,Net-(D5-A)*%
+D24*
+X108458000Y-73533000D02*
+X108458000Y-78740000D01*
+X105791000Y-70866000D02*
+X108458000Y-73533000D01*
+%TO.N,Net-(U1-ADJ)*%
+X131826000Y-65085000D02*
+X131826000Y-76454000D01*
+X133731000Y-63180000D02*
+X131826000Y-65085000D01*
+%TD*%
+M02*
